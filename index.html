@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#2B69B2">
+<title>上海沄广信息科技有限公司 — 沄涌数智 · 广泽百业</title>
+<meta name="description" content="上海沄广信息科技有限公司：专注数字化建设的一站式 IT 服务商，业务覆盖云计算、大数据、IT 基础设施、人工智能、网络安全与物联网六大领域。">
+<link rel="canonical" href="https://www.yunguangsh.com/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<style>
+:root{
+  --deep:#2B69B2;
+  --bright:#008FD7;
+  --azure:#159DD9;
+  --sky:#5EC4F1;
+  --ice:#A0D9F6;
+  --ink:#1F2A37;
+  --gray:#5E6569;
+  --line:#E3EAF2;
+  --bg:#FFFFFF;
+  --bg-soft:#F4F8FC;
+  --navy:#10325C;
+  --grad:linear-gradient(100deg,#2B69B2 0%,#159DD9 55%,#5EC4F1 100%);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC","Noto Sans SC",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+::selection{background:var(--sky);color:#fff}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.mono{font-family:"SF Mono",Menlo,Consolas,"Courier New",monospace}
+
+/* 公司名专用字体：MiSans Semibold 子集（仅含公司名字符，2KB） */
+@font-face{
+  font-family:"MiSans";
+  src:url("assets/fonts/MiSans-Semibold-cn.woff2") format("woff2");
+  font-weight:600;font-style:normal;font-display:swap;
+}
+
+/* ---------- Header ---------- */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  transition:background .35s ease,box-shadow .35s ease,transform .45s ease;
+}
+header.hidden{transform:translateY(-100%)}
+header .bar{
+  display:flex;align-items:center;justify-content:space-between;
+  max-width:1280px;margin:0 auto;padding:14px 32px;
+}
+.logo img{height:56px;width:auto;transition:opacity .3s}
+.logo .white{display:none}
+header.on-hero{background:transparent}
+header.on-hero .logo .color{display:none}
+header.on-hero .logo .white{display:block}
+header.on-hero nav a{color:rgba(255,255,255,.88)}
+header.on-hero nav a:hover,header.on-hero nav a.active{color:#fff}
+header.on-hero .cta{border-color:rgba(255,255,255,.6);color:#fff}
+header.solid{background:rgba(255,255,255,.94);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+nav{display:flex;gap:34px}
+nav a{
+  font-size:15px;color:var(--ink);letter-spacing:.02em;position:relative;padding:4px 0;
+  transition:color .25s;white-space:nowrap;
+}
+nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--bright);
+  transition:width .3s ease;
+}
+nav a:hover::after,nav a.active::after{width:100%}
+nav a:hover{color:var(--deep)}
+.cta{
+  font-size:14px;padding:9px 22px;border:1.5px solid var(--deep);color:var(--deep);border-radius:999px;
+  transition:all .3s;white-space:nowrap;
+}
+.cta:hover{background:var(--deep);color:#fff}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:6px}
+.burger span{width:24px;height:2px;background:var(--ink);transition:.3s}
+header.on-hero .burger span{background:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;min-height:100vh;display:flex;align-items:center;
+  background:linear-gradient(115deg,#1E4E8C 0%,#2B69B2 38%,#159DD9 72%,#5EC4F1 108%);
+  color:#fff;overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 60% 50% at 82% 18%,rgba(94,196,241,.35),transparent 60%),
+    radial-gradient(ellipse 45% 40% at 8% 85%,rgba(16,50,92,.5),transparent 65%);
+}
+.hero .grid-lines{
+  position:absolute;inset:0;opacity:.14;
+  background-image:linear-gradient(rgba(255,255,255,.5) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.5) 1px,transparent 1px);
+  background-size:72px 72px;
+  mask-image:radial-gradient(ellipse 70% 60% at 70% 30%,#000 20%,transparent 75%);
+  -webkit-mask-image:radial-gradient(ellipse 70% 60% at 70% 30%,#000 20%,transparent 75%);
+}
+.hero-inner{position:relative;z-index:2;width:100%;padding:150px 32px 190px}
+.hero .co-name{
+  font-family:"MiSans","PingFang SC","Microsoft YaHei",sans-serif;
+  font-size:clamp(30px,3.4vw,49px);font-weight:600;line-height:1.3;letter-spacing:.06em;
+  width:fit-content;
+}
+.hero .co-en{
+  margin-top:14px;font-size:clamp(15px,1.45vw,21px);letter-spacing:.08em;
+  color:rgba(255,255,255,.78);font-weight:300;width:fit-content;
+}
+.hero .slogan{
+  margin-top:52px;font-size:clamp(22px,2.6vw,34px);font-weight:600;letter-spacing:.16em;
+  color:var(--ice);width:fit-content;
+}
+.hero .slogan-en{
+  margin-top:10px;font-family:Georgia,"Times New Roman",serif;font-style:italic;
+  font-size:clamp(14px,1.2vw,17px);letter-spacing:.02em;color:var(--ice);width:fit-content;
+}
+.hero .sub{
+  margin-top:38px;max-width:960px;font-size:17px;color:rgba(255,255,255,.92);font-weight:300;
+}
+.hero .sub strong{font-weight:600}
+.domains{margin-top:44px;display:flex;flex-wrap:wrap;gap:12px}
+.domains span{
+  font-size:14px;padding:8px 20px;border:1px solid rgba(255,255,255,.35);border-radius:999px;
+  color:rgba(255,255,255,.92);letter-spacing:.08em;backdrop-filter:blur(4px);
+  background:rgba(255,255,255,.06);transition:background .3s,border-color .3s;
+}
+.domains span:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.7)}
+.hero-actions{margin-top:52px;display:flex;gap:18px;flex-wrap:wrap}
+.btn-primary{
+  background:#fff;color:var(--deep);font-weight:600;font-size:15px;padding:14px 38px;border-radius:999px;
+  transition:transform .25s,box-shadow .25s;box-shadow:0 8px 30px rgba(16,50,92,.35);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(16,50,92,.45)}
+.btn-ghost{
+  border:1.5px solid rgba(255,255,255,.55);color:#fff;font-size:15px;padding:14px 38px;border-radius:999px;
+  transition:background .3s,border-color .3s;
+}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.hero-cloud{
+  position:absolute;right:-18%;bottom:-24%;width:88%;max-width:1300px;opacity:.2;z-index:1;
+  pointer-events:none;
+}
+.wave-divider{position:absolute;left:0;right:0;bottom:-1px;z-index:3;display:block;width:100%}
+.scroll-hint{
+  position:absolute;left:50%;bottom:34px;transform:translateX(-50%);z-index:4;
+  font-size:11px;letter-spacing:.4em;color:rgba(255,255,255,.65);text-align:center;
+}
+.scroll-hint::after{
+  content:"";display:block;width:1px;height:34px;margin:10px auto 0;
+  background:linear-gradient(rgba(255,255,255,.8),transparent);
+  animation:drip 2s ease-in-out infinite;
+}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ---------- Sections common ---------- */
+section{padding:110px 0;position:relative}
+.sec-head{margin-bottom:64px}
+.sec-label{
+  display:flex;align-items:center;gap:14px;
+  font-size:12.5px;letter-spacing:.32em;color:var(--bright);text-transform:uppercase;font-weight:600;
+}
+.sec-label::before{content:"";width:34px;height:2px;background:var(--grad)}
+.sec-label .num{font-family:Menlo,Consolas,monospace;color:var(--ice);letter-spacing:.1em}
+.sec-title{font-size:clamp(28px,3.4vw,42px);font-weight:700;letter-spacing:.04em;margin-top:14px}
+.sec-desc{margin-top:16px;max-width:680px;color:var(--gray);font-size:16px}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:72px;align-items:start}
+.about-grid p{color:var(--gray);margin-bottom:20px;font-size:16px}
+.about-grid p strong{color:var(--ink);font-weight:600}
+.stats{
+  display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:20px;overflow:hidden;
+}
+.stat{background:#fff;padding:34px 30px}
+.stat b{
+  font-size:clamp(34px,3vw,44px);font-weight:700;line-height:1;
+  background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;
+  font-family:Menlo,Consolas,"PingFang SC",monospace;letter-spacing:-.01em;
+}
+.stat i{font-style:normal;font-size:.48em;color:transparent;margin-left:2px}
+.stat span{display:block;margin-top:10px;font-size:14px;color:var(--gray);letter-spacing:.04em}
+.stat span.oneline{white-space:nowrap;font-size:13.5px}
+
+/* ---------- Business ---------- */
+.biz{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.biz-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.biz-card{
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:40px 34px;
+  transition:transform .35s ease,box-shadow .35s ease,border-color .35s;position:relative;overflow:hidden;
+}
+.biz-card::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--grad);
+  transform:scaleX(0);transform-origin:left;transition:transform .4s ease;
+}
+.biz-card:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(43,105,178,.12);border-color:var(--ice)}
+.biz-card:hover::before{transform:scaleX(1)}
+.biz-no{font-family:Menlo,Consolas,monospace;font-size:13px;color:var(--azure);letter-spacing:.2em}
+.biz-card h3{font-size:21px;margin:16px 0 14px;letter-spacing:.03em}
+.biz-card p{font-size:14.5px;color:var(--gray)}
+.biz-tags{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.biz-tags em{
+  font-style:normal;font-size:12.5px;color:var(--deep);background:#EAF3FB;
+  padding:4px 12px;border-radius:6px;letter-spacing:.03em;
+}
+
+/* ---------- Solutions ---------- */
+.sol-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.sol{background:#fff;padding:42px 34px;transition:background .35s;position:relative}
+.sol:hover{background:var(--bg-soft)}
+.sol .icon{width:52px;height:52px;margin-bottom:24px}
+.sol h3{font-size:19px;margin-bottom:12px;letter-spacing:.03em}
+.sol h3 small{display:block;font-size:11.5px;color:var(--azure);letter-spacing:.18em;font-weight:500;margin-top:5px;text-transform:uppercase}
+.sol p{font-size:14.5px;color:var(--gray)}
+
+/* ---------- Service capability (steps) ---------- */
+.cap{background:var(--navy);color:#fff;overflow:hidden}
+.cap .sec-label{color:var(--sky)}
+.cap .sec-label .num{color:rgba(94,196,241,.5)}
+.cap .sec-desc{color:rgba(255,255,255,.7)}
+.cap::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse 50% 60% at 85% 10%,rgba(21,157,217,.25),transparent 60%);
+}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;margin-top:10px}
+.step{padding:36px 30px 8px;border-top:2px solid rgba(255,255,255,.14);position:relative;transition:border-color .3s}
+.step:hover{border-top-color:var(--sky)}
+.step .no{
+  font-family:Menlo,Consolas,monospace;font-size:44px;font-weight:700;
+  color:transparent;-webkit-text-stroke:1px rgba(94,196,241,.65);line-height:1;
+}
+.step h3{font-size:18px;margin:20px 0 10px;letter-spacing:.05em}
+.step p{font-size:13.5px;color:rgba(255,255,255,.65)}
+
+/* ---------- Industries & scenarios ---------- */
+.ind-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.ind{
+  border:1px solid var(--line);border-radius:18px;padding:34px 26px;background:#fff;
+  transition:border-color .3s,box-shadow .3s;
+}
+.ind:hover{border-color:var(--sky);box-shadow:0 16px 36px rgba(43,105,178,.1)}
+.ind h3{font-size:19px;letter-spacing:.06em;display:flex;align-items:baseline;gap:10px}
+.ind h3 small{font-size:11px;color:var(--azure);letter-spacing:.16em;text-transform:uppercase;font-weight:500}
+.ind ul{margin-top:16px;list-style:none}
+.ind li{font-size:13.5px;color:var(--gray);padding:7px 0;border-bottom:1px dashed var(--line)}
+.ind li:last-child{border-bottom:0}
+.scn{margin-top:80px}
+.scn-head{font-size:20px;font-weight:600;letter-spacing:.04em;display:flex;align-items:center;gap:14px}
+.scn-head::after{content:"";flex:1;height:1px;background:var(--line)}
+.scn-list{margin-top:34px}
+.scn-item{
+  display:grid;grid-template-columns:64px 320px 1fr;gap:28px;align-items:baseline;
+  padding:26px 8px;border-bottom:1px solid var(--line);transition:background .3s;
+}
+.scn-item:hover{background:var(--bg-soft)}
+.scn-item .idx{font-family:Menlo,Consolas,monospace;font-size:15px;color:var(--azure)}
+.scn-item h4{font-size:16.5px;letter-spacing:.03em}
+.scn-item p{font-size:14px;color:var(--gray)}
+
+/* ---------- Advantages ---------- */
+.adv{background:var(--bg-soft);border-top:1px solid var(--line)}
+.adv-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.adv-item{
+  display:flex;gap:22px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:32px;
+  transition:border-color .3s,transform .3s;
+}
+.adv-item:hover{border-color:var(--ice);transform:translateY(-4px)}
+.adv-item .mark{
+  flex:none;width:46px;height:46px;border-radius:12px;background:var(--grad);
+  display:flex;align-items:center;justify-content:center;
+  font-family:Menlo,Consolas,monospace;color:#fff;font-weight:700;font-size:15px;
+}
+.adv-item h3{font-size:17.5px;margin-bottom:8px;letter-spacing:.03em}
+.adv-item p{font-size:14px;color:var(--gray)}
+.adv-item.wide{grid-column:1/-1}
+
+/* ---------- Vision ---------- */
+.vision{
+  background:linear-gradient(115deg,#1E4E8C,#2B69B2 45%,#159DD9 85%);color:#fff;text-align:center;
+  overflow:hidden;
+}
+.vision::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse 55% 70% at 50% 110%,rgba(94,196,241,.3),transparent 65%);
+}
+.vision .inner{position:relative;max-width:820px;margin:0 auto}
+.vision .quote{font-size:clamp(24px,3vw,36px);font-weight:600;letter-spacing:.1em;line-height:1.6}
+.vision p{margin-top:26px;color:rgba(255,255,255,.82);font-size:16px;font-weight:300}
+.vision .vision-logo{width:250px;margin:0 auto 40px}
+
+/* ---------- Contact ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:stretch}
+.contact-info .row{display:flex;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.contact-info .row:last-child{border-bottom:0}
+.contact-info .k{
+  flex:none;width:96px;font-size:12.5px;letter-spacing:.18em;color:var(--azure);
+  text-transform:uppercase;padding-top:4px;font-weight:600;
+}
+.contact-info .v{font-size:16px;font-weight:500;letter-spacing:0;min-width:0}
+.contact-info .v small{display:block;font-size:13px;color:var(--gray);font-weight:400;margin-top:2px}
+.contact-info .v.co{letter-spacing:.3em}
+.contact-info .v.co small{font-size:11.5px;letter-spacing:.04em}
+/* 地址行：桌面/平板单行显示，字号随视口微调；小手机允许折行 */
+.contact-info .v-addr{
+  white-space:nowrap;
+  font-size:clamp(13.5px,1.25vw,16px);
+  letter-spacing:-.01em;
+}
+.contact-card{
+  background:var(--grad);border-radius:22px;padding:52px 46px;color:#fff;position:relative;overflow:hidden;
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.contact-card::after{
+  content:"";position:absolute;right:-70px;bottom:-70px;width:260px;height:260px;border-radius:50%;
+  border:40px solid rgba(255,255,255,.12);
+}
+.contact-card h3{font-size:26px;letter-spacing:.08em}
+.contact-card .slogan-en{
+  margin-top:10px;font-size:14.5px;letter-spacing:.04em;color:rgba(255,255,255,.78);
+  font-family:Georgia,"Times New Roman",serif;font-style:italic;
+}
+.contact-card p{margin-top:14px;color:rgba(255,255,255,.85);font-size:14.5px;font-weight:300;max-width:380px}
+.contact-card .mail{
+  margin-top:44px;display:inline-flex;align-items:center;gap:12px;font-size:20px;font-weight:600;
+  font-family:"Helvetica Neue",Helvetica,Arial,"PingFang SC",sans-serif;letter-spacing:.02em;
+}
+.contact-card .mail:hover{text-decoration:underline}
+.contact-card img{width:190px;margin-bottom:36px}
+
+/* ---------- Footer ---------- */
+footer{background:var(--navy);color:rgba(255,255,255,.72);padding:64px 0 0;font-size:13.5px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:48px;padding-bottom:52px}
+.foot-grid img{width:170px;margin-bottom:20px}
+.foot-grid h4{color:#fff;font-size:14px;letter-spacing:.14em;margin-bottom:18px;font-weight:600}
+.foot-grid a{display:block;padding:5px 0;transition:color .25s}
+.foot-grid a:hover{color:var(--sky)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding:22px 0;
+  display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+  font-size:12.5px;color:rgba(255,255,255,.5);
+}
+.foot-bottom a{color:rgba(255,255,255,.6)}
+.foot-bottom a:hover{color:var(--sky)}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ==========================================================
+   Responsive — 三档自适应：手机 / 平板 / 桌面
+   断点：≤1024px（平板） / ≤768px（大手机·小平板） / ≤480px（小手机）
+   注意：.hero-inner 与 .wrap 是同一元素，padding 必须用
+   .wrap.hero-inner 提高特异性，避免被 .wrap 规则覆盖
+   ========================================================== */
+
+/* ---------- 平板：≤1024px ---------- */
+@media(max-width:1024px){
+  .about-grid,.contact-grid{grid-template-columns:1fr;gap:48px}
+  .biz-grid{grid-template-columns:1fr}
+  .sol-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr;gap:28px}
+  .ind-grid{grid-template-columns:1fr 1fr}
+  .adv-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-cloud{opacity:.35}
+  .scn-item{grid-template-columns:48px 1fr;grid-template-rows:auto auto}
+  .scn-item p{grid-column:2}
+
+  /* 平板：收紧留白，标题适当放大 */
+  .wrap.hero-inner{padding:132px 28px 160px}
+  .hero .slogan{margin-top:40px}
+  .hero .sub{margin-top:30px;font-size:16px}
+  .domains{margin-top:36px}
+  .hero-actions{margin-top:40px}
+}
+
+/* ---------- 平板横屏 / 中屏：导航项过挤，压缩间距避免换行 ---------- */
+@media(min-width:769px) and (max-width:1240px){
+  header .bar{padding:14px 20px;gap:16px}
+  .logo img{height:46px}
+  nav{gap:0}
+  nav a{
+    padding:8px 10px;font-size:13px;letter-spacing:0;
+    white-space:nowrap;
+  }
+  .cta{padding:9px 18px;font-size:13px;white-space:nowrap}
+}
+
+/* ---------- 平板竖屏（≤900px）：导航切汉堡，避免与 logo 挤压 ---------- */
+@media(min-width:769px) and (max-width:900px){
+  nav,.cta{display:none}
+  .burger{display:flex}
+  header.open{background:rgba(255,255,255,.97)}
+  header.open nav{
+    display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;
+    background:#fff;box-shadow:0 20px 30px rgba(16,50,92,.12);padding:12px 28px 24px;
+  }
+  header.open nav a{padding:14px 0;border-bottom:1px solid var(--line);color:var(--ink);font-size:15px}
+  header.open .burger span{background:var(--ink)}
+
+  /* 平板竖屏用汉堡布局，Hero 顶部留白相应收紧 */
+  .wrap.hero-inner{padding:112px 28px 120px}
+  .hero .co-name{font-size:clamp(30px,4.6vw,42px)}
+  .hero .slogan{margin-top:34px}
+  .hero .sub{margin-top:26px}
+  .domains{margin-top:30px}
+  .hero-actions{margin-top:34px}
+}
+
+/* ---------- 大手机 / 小平板：≤768px ---------- */
+@media(max-width:768px){
+  :root{--nav-h:68px}
+
+  nav,.cta{display:none}
+  .burger{display:flex}
+  header.open{background:rgba(255,255,255,.97)}
+  header.open nav{
+    display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;
+    background:#fff;box-shadow:0 20px 30px rgba(16,50,92,.12);padding:12px 28px 24px;
+  }
+  header.open nav a{padding:14px 0;border-bottom:1px solid var(--line);color:var(--ink)}
+  header.open .burger span{background:var(--ink)}
+
+  .sol-grid,.steps,.ind-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:72px 0}
+  .wrap{padding:0 28px}
+
+  /* ---- Hero 移动端重排：清除 fixed header 遮挡 ---- */
+  /* 关键：使用 .wrap.hero-inner 提高特异性，确保 padding 生效 */
+  .wrap.hero-inner{
+    padding:calc(var(--nav-h) + 44px) 28px 104px;
+    min-height:100vh;
+  }
+  .hero{align-items:flex-start;min-height:100vh}
+  .hero .co-name{
+    font-size:clamp(26px,7.2vw,40px);
+    line-height:1.32;letter-spacing:.02em;
+    white-space:normal;
+  }
+  .hero .co-en{
+    margin-top:12px;font-size:clamp(13px,3.6vw,17px);
+    letter-spacing:.05em;line-height:1.5;
+  }
+  .hero .slogan{
+    margin-top:30px;font-size:clamp(20px,5.6vw,28px);
+    letter-spacing:.1em;
+  }
+  .hero .slogan-en{
+    margin-top:8px;font-size:clamp(12px,3.2vw,15px);
+  }
+  .hero .sub{
+    margin-top:24px;font-size:15px;line-height:1.75;
+  }
+  .hero .sub br{display:none}
+  .domains{margin-top:28px;gap:8px}
+  .domains span{
+    font-size:12.5px;padding:6px 14px;letter-spacing:.04em;
+  }
+  .hero-actions{margin-top:32px;gap:12px}
+  .btn-primary,.btn-ghost{
+    font-size:14px;padding:12px 26px;
+  }
+
+  /* 移动端隐藏滚动提示（屏幕高度不够时会压住按钮） */
+  .scroll-hint{display:none}
+
+  /* Logo 缩小，给标题留出呼吸空间 */
+  .logo img{height:44px}
+  header .bar{padding:12px 28px}
+
+  /* ---- 愿景 quote：手机端压缩至单行 ---- */
+  .vision .quote{
+    font-size:clamp(17px,4.9vw,22px);
+    letter-spacing:.05em;line-height:1.5;
+    white-space:nowrap;
+  }
+  .vision .inner{max-width:100%}
+  .vision .vision-logo{width:190px;margin:0 auto 30px}
+
+  /* ---- 联系方式：小屏允许地址折行，避免溢出 ---- */
+  .contact-info .row{gap:14px}
+  .contact-info .k{width:78px;font-size:11.5px;letter-spacing:.14em}
+  .contact-info .v{font-size:15px}
+  .contact-info .v-addr{white-space:normal;font-size:14.5px;letter-spacing:0}
+  /* 公司名行：收紧字距避免「司」字折行 */
+  .contact-info .v.co{letter-spacing:.06em;font-size:14.5px}
+  .contact-info .v.co small{font-size:11px;letter-spacing:.02em}
+}
+
+/* ---------- 小手机：≤480px ---------- */
+@media(max-width:480px){
+  :root{--nav-h:62px}
+
+  section{padding:60px 0}
+  .wrap{padding:0 22px}
+
+  .wrap.hero-inner{
+    padding:calc(var(--nav-h) + 36px) 22px 88px;
+  }
+  .logo img{height:38px}
+  header .bar{padding:12px 22px}
+
+  .hero .co-name{
+    font-size:clamp(23px,7vw,30px);line-height:1.35;
+  }
+  .hero .co-en{
+    margin-top:10px;font-size:12.5px;letter-spacing:.04em;line-height:1.5;
+  }
+  .hero .slogan{
+    margin-top:26px;font-size:clamp(19px,5.4vw,24px);letter-spacing:.08em;
+  }
+  .hero .slogan-en{margin-top:6px;font-size:12px}
+  .hero .sub{margin-top:20px;font-size:14.5px;line-height:1.75}
+  .domains{margin-top:24px;gap:8px}
+  .domains span{font-size:12px;padding:5px 12px}
+  .hero-actions{margin-top:28px;gap:10px}
+  .btn-primary,.btn-ghost{font-size:13.5px;padding:11px 22px}
+
+  /* 按钮在小屏占满一行更好点 */
+  .hero-actions .btn-primary,.hero-actions .btn-ghost{flex:1 1 100%;text-align:center}
+
+  /* 小手机愿景 quote：进一步收紧字号保证单行 */
+  .vision .quote{font-size:clamp(15px,4.7vw,19px);letter-spacing:.03em}
+  .vision .vision-logo{width:160px;margin:0 auto 24px}
+  .vision p{font-size:14px;margin-top:20px}
+
+  .foot-bottom{flex-direction:column;gap:8px;text-align:center}
+}
+
+/* ---------- 横屏矮屏：修正 Hero 被裁切 ---------- */
+@media(max-height:520px) and (orientation:landscape){
+  .wrap.hero-inner{padding:calc(var(--nav-h) + 24px) 28px 56px}
+  .scroll-hint{display:none}
+  .hero .slogan{margin-top:20px}
+  .hero .sub{margin-top:16px}
+  .domains{margin-top:20px}
+  .hero-actions{margin-top:24px}
+}
+
+/* ---------- 触控设备：去掉 hover 位移，避免点击后卡住 ---------- */
+@media(hover:none){
+  .btn-primary:hover{transform:none}
+  .btn-ghost:hover{background:transparent}
+  .domains span:hover{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.35)}
+}
+
+/* ---------- 尊重系统「减少动态效果」偏好 ---------- */
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+  html{scroll-behavior:auto !important}
+}
+
+/* ==========================================================
+   安全区域适配（iPhone 刘海 / 底部 Home Indicator）
+   使用 dvh 让 Hero 在移动端浏览器地址栏收放时不跳动
+   ========================================================== */
+:root{
+  --safe-t:env(safe-area-inset-top,0px);
+  --safe-b:env(safe-area-inset-bottom,0px);
+  --safe-l:env(safe-area-inset-left,0px);
+  --safe-r:env(safe-area-inset-right,0px);
+}
+@supports(height:100dvh){
+  .hero{min-height:100dvh}
+  .wrap.hero-inner{min-height:100dvh}
+}
+@media(max-width:768px){
+  /* header 顶部留出刘海区 */
+  header{padding-top:var(--safe-t)}
+  header .bar{padding-left:calc(28px + var(--safe-l));padding-right:calc(28px + var(--safe-r))}
+  .wrap{padding-left:calc(28px + var(--safe-l));padding-right:calc(28px + var(--safe-r))}
+  .wrap.hero-inner{padding-bottom:calc(104px + var(--safe-b))}
+  /* 页面底部避免被 Home Indicator 遮挡 */
+  footer .wrap{padding-bottom:calc(24px + var(--safe-b))}
+}
+@media(max-width:480px){
+  header .bar{padding-left:calc(22px + var(--safe-l));padding-right:calc(22px + var(--safe-r))}
+  .wrap{padding-left:calc(22px + var(--safe-l));padding-right:calc(22px + var(--safe-r))}
+  .wrap.hero-inner{padding-bottom:calc(88px + var(--safe-b))}
+  footer .wrap{padding-bottom:calc(20px + var(--safe-b))}
+}
+
+/* ---------- 微信内置浏览器 / 移动端地址栏收放的高度抖动修复 ---------- */
+@media(max-width:768px){
+  .hero{min-height:auto}
+  .wrap.hero-inner{min-height:auto}
+}
+</style>
+</head>
+<body>
+
+<header id="header" class="on-hero">
+  <div class="bar">
+    <a class="logo" href="#top" aria-label="沄广科技首页">
+      <img class="white" src="assets/logo-white.png" alt="沄广科技 YunGuang Tech">
+      <img class="color" src="assets/logo-horizontal.png" alt="沄广科技 YunGuang Tech">
+    </a>
+    <nav id="nav">
+      <a href="#about">走进沄广</a>
+      <a href="#business">核心业务</a>
+      <a href="#solutions">解决方案</a>
+      <a href="#capability">服务能力</a>
+      <a href="#industries">行业场景</a>
+      <a href="#advantages">公司优势</a>
+    </nav>
+    <a class="cta" href="#contact">联系我们</a>
+    <button class="burger" id="burger" aria-label="菜单"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top" style="padding:0">
+  <div class="grid-lines"></div>
+  <div class="wrap hero-inner">
+    <h1 class="co-name">上海沄广信息科技有限公司</h1>
+    <div class="co-en">Shanghai Yunguang Information Technology Co., Ltd.</div>
+    <div class="slogan">沄涌数智 · 广泽百业</div>
+    <div class="slogan-en">Intelligence Surges. Industries Flourish.</div>
+    <p class="sub">专注于数字化建设的 <strong>一站式 IT 综合服务商</strong> —— 以「方案 + 产品 + 服务」一体化交付能力，<br>让客户只需面对一个团队，即可获得从规划到运营的全程支持。</p>
+    <div class="domains">
+      <span>云计算</span><span>大数据</span><span>IT 基础设施</span>
+      <span>人工智能</span><span>网络安全</span><span>物联网</span>
+    </div>
+    <div class="hero-actions">
+      <a class="btn-primary" href="#solutions">探索解决方案</a>
+      <a class="btn-ghost" href="#about">了解沄广</a>
+    </div>
+  </div>
+  <img class="hero-cloud" src="assets/cloud-white.png" alt="" aria-hidden="true">
+  <svg class="wave-divider" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,64 C240,110 420,10 720,44 C1020,78 1200,20 1440,58 L1440,110 L0,110 Z" fill="#F4F8FC" opacity=".45"/>
+    <path d="M0,82 C260,112 480,34 760,62 C1040,90 1240,44 1440,76 L1440,110 L0,110 Z" fill="#ffffff"/>
+  </svg>
+  <div class="scroll-hint">SCROLL</div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-label"><span class="num">01</span>ABOUT US</div>
+      <h2 class="sec-title">走进沄广</h2>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p><strong>上海沄广信息科技有限公司</strong>成立于 2021 年 1 月，是一家<strong>专注于数字化建设的 IT 综合服务商</strong>。公司办公地址位于上海市静安区铜仁路 299 号 SOHO 东海广场。</p>
+        <p>公司业务覆盖<strong>云计算、大数据、IT 基础设施、人工智能、网络安全与物联网</strong>六大领域。围绕政府、教育、医疗及企业客户的实际需求，提供从网络、安全、服务器存储到云与数据中心的整体解决方案，并配套软件开发、IT 产品化服务、软硬件供应与综合运维。</p>
+        <p>自成立以来，公司始终坚持<strong>本地化服务路线</strong>——扎根上海、覆盖全市及长三角地区，以快速响应和贴身服务，帮助客户把数字化项目<strong>建得成、用得好、管得住</strong>。面向智能化时代，公司正以云计算与 IT 基础设施业务为基础，加快布局人工智能与物联网方向，努力成为客户身边可信赖的数字化伙伴。</p>
+      </div>
+      <div class="stats reveal">
+        <div class="stat"><b>2021<i>年</i></b><span>公司成立</span></div>
+        <div class="stat"><b>4<i>大行业</i></b><span class="oneline">政务 · 教育 · 医疗 · 企业</span></div>
+        <div class="stat"><b>6<i>大领域</i></b><span>核心业务</span></div>
+        <div class="stat"><b>1<i>站式</i></b><span>方案 + 产品 + 服务</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BUSINESS ================= -->
+<section id="business" class="biz">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-label"><span class="num">02</span>CORE BUSINESS</div>
+      <h2 class="sec-title">核心业务</h2>
+      <p class="sec-desc">三大业务板块层次分明、相互支撑：既可独立交付，也可组合成完整的整体解决方案。</p>
+    </div>
+    <div class="biz-grid">
+      <div class="biz-card reveal">
+        <div class="biz-no">B / 01</div>
+        <h3>整体解决方案与系统集成</h3>
+        <p>面向政府、教育、医疗及企业客户的信息化建设需求，提供覆盖项目全生命周期的系统集成服务：需求调研与咨询规划、方案设计、设备选型与采购、现场实施部署、系统联调测试与交付验收。项目责任边界清晰，客户无需在多家供应商之间周旋。</p>
+        <div class="biz-tags"><em>咨询规划</em><em>方案设计</em><em>集成交付</em><em>联调验收</em></div>
+      </div>
+      <div class="biz-card reveal">
+        <div class="biz-no">B / 02</div>
+        <h3>软件开发与 IT 产品化服务</h3>
+        <p>依托软件开发能力，提供面向业务场景的定制化开发与 IT 产品化服务，方向涵盖人工智能基础软件与应用软件开发、网络与信息安全软件开发、物联网技术研发等，以可复用的产品化模块缩短从需求到上线的周期。</p>
+        <div class="biz-tags"><em>定制开发</em><em>AI 软件</em><em>安全软件</em><em>产品化模块</em></div>
+      </div>
+      <div class="biz-card reveal">
+        <div class="biz-no">B / 03</div>
+        <h3>综合运维与产品供应</h3>
+        <p>提供信息系统运行维护服务与计算机系统服务，远程与现场相结合，保障系统长期稳定运行；经营网络、信息安全、人工智能、云计算、物联网设备及计算机软硬件等产品的销售与配套服务，从选型、供货到调试上线一站式完成。</p>
+        <div class="biz-tags"><em>运行维护</em><em>定期巡检</em><em>设备供应</em><em>调试上线</em></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOLUTIONS ================= -->
+<section id="solutions">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-label"><span class="num">03</span>SOLUTIONS</div>
+      <h2 class="sec-title">产品与解决方案</h2>
+      <p class="sec-desc">基于六大核心业务领域，围绕客户核心场景形成六大类产品与解决方案。</p>
+    </div>
+    <div class="sol-grid">
+      <div class="sol reveal">
+        <svg class="icon" viewBox="0 0 52 52" fill="none"><path d="M14 38a9 9 0 1 1 1.6-17.85A12 12 0 0 1 38.6 23 8.5 8.5 0 0 1 38 40H16" stroke="url(#g1)" stroke-width="2.6" stroke-linecap="round"/><defs><linearGradient id="g1" x1="0" y1="0" x2="52" y2="52"><stop stop-color="#2B69B2"/><stop offset="1" stop-color="#5EC4F1"/></linearGradient></defs></svg>
+        <h3>云计算与数据中心<small>Cloud &amp; Data Center</small></h3>
+        <p>私有云、混合云建设及上云迁移服务，实现 IT 资源池化与弹性调度；面向数据中心场景提供服务器、存储、备份容灾等基础设施建设，保障核心业务连续稳定运行。</p>
+      </div>
+      <div class="sol reveal">
+        <svg class="icon" viewBox="0 0 52 52" fill="none"><ellipse cx="26" cy="13" rx="14" ry="5.5" stroke="#2B69B2" stroke-width="2.6"/><path d="M12 13v13c0 3 6.3 5.5 14 5.5S40 29 40 26V13" stroke="#159DD9" stroke-width="2.6"/><path d="M12 26v13c0 3 6.3 5.5 14 5.5S40 42 40 39V26" stroke="#5EC4F1" stroke-width="2.6"/></svg>
+        <h3>大数据服务<small>Big Data</small></h3>
+        <p>围绕数据采集、处理、存储与分析需求，提供大数据服务与工业互联网数据服务，帮助客户盘活数据资产，让数据真正支撑管理决策与业务创新。</p>
+      </div>
+      <div class="sol reveal">
+        <svg class="icon" viewBox="0 0 52 52" fill="none"><rect x="8" y="9" width="36" height="10" rx="3" stroke="#2B69B2" stroke-width="2.6"/><rect x="8" y="23" width="36" height="10" rx="3" stroke="#159DD9" stroke-width="2.6"/><rect x="8" y="37" width="36" height="10" rx="3" stroke="#5EC4F1" stroke-width="2.6"/><circle cx="15" cy="14" r="1.6" fill="#2B69B2"/><circle cx="15" cy="28" r="1.6" fill="#159DD9"/><circle cx="15" cy="42" r="1.6" fill="#5EC4F1"/></svg>
+        <h3>IT 基础设施<small>IT Infrastructure</small></h3>
+        <p>面向园区、校园、医院、企业总部等场景，提供网络规划与组网建设、服务器与存储部署、机房建设等服务，构建高速、稳定、可扩展的 IT 底座，随业务按需扩容。</p>
+      </div>
+      <div class="sol reveal">
+        <svg class="icon" viewBox="0 0 52 52" fill="none"><circle cx="26" cy="26" r="7" stroke="#159DD9" stroke-width="2.6"/><path d="M26 6v8M26 38v8M6 26h8M38 26h8M11.9 11.9l5.6 5.6M34.5 34.5l5.6 5.6M40.1 11.9l-5.6 5.6M17.5 34.5l-5.6 5.6" stroke="#5EC4F1" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <h3>人工智能应用<small>AI Application</small></h3>
+        <p>提供人工智能行业应用系统集成服务，配套 AI 基础软件与应用软件开发、人工智能硬件供应，支持 AI 能力在客户业务场景中安全落地，把握智能化发展机遇。</p>
+      </div>
+      <div class="sol reveal">
+        <svg class="icon" viewBox="0 0 52 52" fill="none"><path d="M26 5l16 6v12c0 10.5-6.8 18.4-16 22-9.2-3.6-16-11.5-16-22V11l16-6z" stroke="url(#g2)" stroke-width="2.6" stroke-linejoin="round"/><path d="M18.5 26l5.5 5.5 10-10" stroke="#159DD9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="g2" x1="8" y1="5" x2="44" y2="46"><stop stop-color="#2B69B2"/><stop offset="1" stop-color="#5EC4F1"/></linearGradient></defs></svg>
+        <h3>网络安全<small>Cyber Security</small></h3>
+        <p>围绕等级保护及数据安全合规要求，提供安全咨询、方案设计、产品部署与整改建设服务，通过防火墙、入侵防御、日志审计、终端安全等组合建立纵深防御体系。</p>
+      </div>
+      <div class="sol reveal">
+        <svg class="icon" viewBox="0 0 52 52" fill="none"><circle cx="26" cy="26" r="4" fill="#159DD9"/><circle cx="10" cy="12" r="3.4" stroke="#2B69B2" stroke-width="2.4"/><circle cx="42" cy="12" r="3.4" stroke="#2B69B2" stroke-width="2.4"/><circle cx="10" cy="40" r="3.4" stroke="#5EC4F1" stroke-width="2.4"/><circle cx="42" cy="40" r="3.4" stroke="#5EC4F1" stroke-width="2.4"/><path d="M12.7 14.4l9.8 8.2M39.3 14.4l-9.8 8.2M12.7 37.6l9.8-8.2M39.3 37.6l-9.8-8.2" stroke="#A0D9F6" stroke-width="2.2"/></svg>
+        <h3>物联网<small>IoT</small></h3>
+        <p>提供物联网技术服务、应用服务与技术研发，配套物联网设备、可穿戴智能设备等终端供应，实现设备互联、数据采集与智能化管理，服务智慧园区、智慧校园等场景。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CAPABILITY ================= -->
+<section id="capability" class="cap">
+  <div class="wrap" style="position:relative;z-index:2">
+    <div class="sec-head reveal">
+      <div class="sec-label"><span class="num">04</span>SERVICE CAPABILITY</div>
+      <h2 class="sec-title">技术服务能力</h2>
+      <p class="sec-desc">覆盖项目全生命周期的「咨询 — 实施 — 运维 — 优化」服务体系，让每一个项目从规划到运营都有专业保障。</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="no">01</div>
+        <h3>咨询与规划设计</h3>
+        <p>基于对客户业务的深入理解，提供信息化顶层设计、架构规划与产品选型咨询，在立项阶段明确方向、合理控制投入。</p>
+      </div>
+      <div class="step reveal">
+        <div class="no">02</div>
+        <h3>集成实施与项目管理</h3>
+        <p>制定实施计划与回退方案，对质量、进度、成本全过程管控；系统联调与验收测试后，交付完整的配置文档与竣工资料。</p>
+      </div>
+      <div class="step reveal">
+        <div class="no">03</div>
+        <h3>运维与售后保障</h3>
+        <p>远程诊断与现场支持相结合，通过定期巡检、补丁升级、策略优化和扩容调整，将故障风险化解在萌芽状态。</p>
+      </div>
+      <div class="step reveal">
+        <div class="no">04</div>
+        <h3>培训与知识转移</h3>
+        <p>为客户运维人员提供产品操作与日常维护培训，完成完整的文档移交与知识转移，帮助客户建立自身运维能力。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= INDUSTRIES & SCENARIOS ================= -->
+<section id="industries">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-label"><span class="num">05</span>INDUSTRIES &amp; SCENARIOS</div>
+      <h2 class="sec-title">服务行业与典型场景</h2>
+      <p class="sec-desc">长期服务多个关键行业，熟悉各行业的业务流程与合规要求。</p>
+    </div>
+    <div class="ind-grid">
+      <div class="ind reveal">
+        <h3>政务<small>GOVERNMENT</small></h3>
+        <ul><li>政务信息化与电子政务平台</li><li>数据安全与等保合规</li><li>系统集成 · 网络安全 · 数据处理</li></ul>
+      </div>
+      <div class="ind reveal">
+        <h3>教育<small>EDUCATION</small></h3>
+        <ul><li>校园网络与智慧校园</li><li>教学信息化平台</li><li>网络建设 · 软件开发 · 运维保障</li></ul>
+      </div>
+      <div class="ind reveal">
+        <h3>医疗<small>HEALTHCARE</small></h3>
+        <ul><li>医疗信息化与院内数据安全</li><li>业务连续性保障</li><li>基础设施集成 · 存储与安全方案</li></ul>
+      </div>
+      <div class="ind reveal">
+        <h3>企业<small>ENTERPRISE</small></h3>
+        <ul><li>办公网络与数据中心</li><li>上云与数字化运营</li><li>一体化产品方案 · 综合运维</li></ul>
+      </div>
+    </div>
+
+    <div class="scn">
+      <div class="scn-head reveal">典型服务场景</div>
+      <div class="scn-list">
+        <div class="scn-item reveal">
+          <span class="idx">S.01</span>
+          <h4>政务 · 网络安全与等保合规建设</h4>
+          <p>从差距分析、方案设计到产品部署、策略加固，帮助客户建立「事前防护、事中监测、事后溯源」的安全体系。</p>
+        </div>
+        <div class="scn-item reveal">
+          <span class="idx">S.02</span>
+          <h4>教育 · 智慧校园网络建设</h4>
+          <p>教学区、办公区、宿舍区有线无线一体化组网，配套上网行为管理与出口安全防护，支撑智慧校园应用稳定运行。</p>
+        </div>
+        <div class="scn-item reveal">
+          <span class="idx">S.03</span>
+          <h4>医疗 · 核心业务系统基础架构保障</h4>
+          <p>服务器与存储平台建设、数据备份容灾与院内网络安全加固，保障医疗业务系统连续运行与医疗数据安全。</p>
+        </div>
+        <div class="scn-item reveal">
+          <span class="idx">S.04</span>
+          <h4>企业 · 一体化数字化底座建设</h4>
+          <p>「网络 + 安全 + 服务器存储 + 云」一体化方案与多分支互联组网，以合理投入构建支撑业务发展的 IT 底座。</p>
+        </div>
+        <div class="scn-item reveal">
+          <span class="idx">S.05</span>
+          <h4>智能化 · AI 与物联网应用落地</h4>
+          <p>从场景梳理、方案设计到软件开发与设备部署，让 AI 与物联网能力在客户业务环境中真正落地。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ADVANTAGES ================= -->
+<section id="advantages" class="adv">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-label"><span class="num">06</span>WHY YUNGUANG</div>
+      <h2 class="sec-title">公司优势</h2>
+    </div>
+    <div class="adv-grid">
+      <div class="adv-item reveal">
+        <div class="mark">A1</div>
+        <div><h3>全栈业务覆盖</h3><p>业务贯通六大领域，提供架构级整体方案，避免多厂商、多供应商拼接带来的协调与责任风险。</p></div>
+      </div>
+      <div class="adv-item reveal">
+        <div class="mark">A2</div>
+        <div><h3>一站式服务</h3><p>从咨询规划、方案设计、产品供应到集成实施、综合运维与优化提升，覆盖项目全周期，显著降低沟通与协调成本。</p></div>
+      </div>
+      <div class="adv-item reveal">
+        <div class="mark">A3</div>
+        <div><h3>本地化快速响应</h3><p>扎根上海，服务网络覆盖全市及长三角地区，响应快、到场快，服务贴身。</p></div>
+      </div>
+      <div class="adv-item reveal">
+        <div class="mark">A4</div>
+        <div><h3>合规稳健经营</h3><p>经上海市闵行区市场监督管理局核准设立，经营范围完整覆盖信息技术服务、软件开发、系统集成与设备销售等业务，依法合规经营。</p></div>
+      </div>
+      <div class="adv-item wide reveal">
+        <div class="mark">A5</div>
+        <div><h3>持续演进能力</h3><p>在传统集成与运维业务稳健发展的同时，持续投入人工智能、大数据与物联网等新兴方向，为客户提供面向未来的技术方案。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VISION ================= -->
+<section class="vision">
+  <div class="wrap">
+    <div class="inner reveal">
+      <img class="vision-logo" src="assets/logo-white.png" alt="沄广科技 YunGuang Tech">
+      <div class="quote">成为您身边值得信赖的数字化伙伴</div>
+      <p>作为<strong>专注于数字化建设的 IT 综合服务商</strong>，沄广科技将巩固整体解决方案与系统集成、综合运维等基本盘业务，做深做透政府、教育、医疗、企业行业市场；加快人工智能、大数据与物联网方向的能力建设，以更专业的技术、更可靠的服务，为各行业客户的数字化、智能化转型贡献力量。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="sec-label"><span class="num">07</span>CONTACT</div>
+      <h2 class="sec-title">联系我们</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="row"><span class="k">Company</span><span class="v co">上海沄广信息科技有限公司<small>Shanghai Yunguang Information Technology Co., Ltd.</small></span></div>
+        <div class="row"><span class="k">Hotline</span><span class="v">400-018-0581<small>服务咨询热线</small></span></div>
+        <div class="row"><span class="k">E-mail</span><span class="v">info@yunguangsh.com<small>商务合作与业务咨询</small></span></div>
+        <div class="row row-addr"><span class="k">Address</span><span class="v v-addr">上海市静安区铜仁路&nbsp;299&nbsp;号&nbsp;SOHO&nbsp;东海广场&nbsp;4302&nbsp;室<small>服务覆盖上海全市及长三角地区</small></span></div>
+        <div class="row"><span class="k">Website</span><span class="v">www.yunguangsh.com</span></div>
+      </div>
+      <div class="contact-card reveal">
+        <div>
+          <img src="assets/logo-white.png" alt="沄广科技 YunGuang Tech">
+          <h3>沄涌数智 · 广泽百业</h3>
+          <div class="slogan-en">Intelligence Surges. Industries Flourish.</div>
+          <p>无论您处于咨询规划、建设实施还是运维优化阶段，都欢迎与沄广科技取得联系，我们将为您提供贴身、专业的支持。</p>
+        </div>
+        <a class="mail" href="mailto:info@yunguangsh.com">info@yunguangsh.com →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img src="assets/logo-white.png" alt="沄广科技 YunGuang Tech">
+        <p>专注数字化建设的一站式 IT 综合服务商<br>沄涌数智 · 广泽百业</p>
+      </div>
+      <div>
+        <h4>导航</h4>
+        <a href="#about">走进沄广</a>
+        <a href="#business">核心业务</a>
+        <a href="#solutions">解决方案</a>
+        <a href="#capability">服务能力</a>
+      </div>
+      <div>
+        <h4>业务领域</h4>
+        <a href="#solutions">云计算与数据中心</a>
+        <a href="#solutions">大数据服务</a>
+        <a href="#solutions">人工智能应用</a>
+        <a href="#solutions">网络安全 · 物联网</a>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <a href="tel:4000180581">400-018-0581</a>
+        <a href="mailto:info@yunguangsh.com">info@yunguangsh.com</a>
+        <a href="#contact">上海市静安区铜仁路 299 号<br>SOHO 东海广场 4302 室</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 上海沄广信息科技有限公司 版权所有</span>
+      <span style="display:inline-flex;align-items:center;gap:20px;flex-wrap:wrap">
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">沪ICP备2026055460号-1</a>
+        <a href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010602010653" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px"><img src="assets/gongan.png" alt="公安备案图标" style="width:14px;height:14px">沪公网安备31010602010653号</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var header = document.getElementById('header');
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+
+  var lastY = 0;
+  function onScroll(){
+    var y = window.scrollY;
+    if (y > window.innerHeight * 0.72){
+      header.classList.remove('on-hero');
+      header.classList.add('solid');
+    } else {
+      header.classList.add('on-hero');
+      header.classList.remove('solid');
+      header.classList.remove('open');
+    }
+    if (y > 560 && y > lastY + 6){
+      header.classList.add('hidden');
+      header.classList.remove('open');
+    } else if (y < lastY - 6 || y <= 560){
+      header.classList.remove('hidden');
+    }
+    lastY = y;
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  burger.addEventListener('click', function(){
+    header.classList.toggle('open');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){ header.classList.remove('open'); });
+  });
+
+  // 口号中英文精确等宽：按中文宽度自动分配英文字距
+  var sloganCn = document.querySelector('.hero .slogan');
+  var sloganEn = document.querySelector('.hero .slogan-en');
+  function fitSlogan(){
+    if(!sloganCn || !sloganEn) return;
+    sloganEn.style.letterSpacing = '0px';
+    var diff = sloganCn.offsetWidth - sloganEn.offsetWidth;
+    var n = sloganEn.textContent.length;
+    sloganEn.style.letterSpacing = Math.max(0, diff / (n - 1)) + 'px';
+  }
+  window.addEventListener('load', fitSlogan);
+  window.addEventListener('resize', fitSlogan);
+  fitSlogan();
+
+  // reveal on scroll
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  // scroll spy
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var secs = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var spy = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting){
+        links.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id); });
+      }
+    });
+  }, {rootMargin:'-40% 0px -55% 0px'});
+  secs.forEach(function(s){ if(s) spy.observe(s); });
+})();
+</script>
+</body>
+</html>
